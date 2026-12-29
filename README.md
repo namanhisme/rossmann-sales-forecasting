@@ -39,8 +39,6 @@ The competition data is **not redistributed here** (licence: "Subject to Competi
 Six summer weeks with no public holidays; models trained on a 100k-row sample; point forecasts only; no causal estimate of promotion effect.
 
 ## Team
-- **Phạm Nam Anh:** team lead, data preparation and validation design
-- **Vương Ngọc Nguyên Vũ:** machine learning models
-- **Nguyễn Hoàng Thiên Phong:** team member
-
-Original repository: https://github.com/hguyenvxf/AIA-Project
+- **Pháº¡m Nam Anh:** team lead, data preparation and validation design
+- **VÆ°Æ¡ng Ngá»c NguyÃªn VÅ©:** machine learning models
+- **Nguyá»…n HoÃ ng ThiÃªn Phong:** team member
